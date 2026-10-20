@@ -116,7 +116,7 @@ Zhongwen Xu<sup class="author-star"></sup> and <strong class="author-hl">Zihan D
       <strong>Tencent AIPD</strong>
       <span>
         <em>Research Intern (Rhino-Bird Elite Talent)</em>
-        <small class="experience-dates">2025.06 - 2026.03</small>
+        <small class="experience-dates">2023.10 - 2024.03, 2025.06 - 2026.03</small>
         <small class="experience-mentor">Mentor: Zhongwen Xu</small>
       </span>
     </div>
