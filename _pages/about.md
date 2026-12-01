@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="anchor" id="about-me"></div>
 
-I am currently a Ph.D. candidate at the Institute of Artificial Intelligence, Beihang University, and a member of [CoLab](https://colalab.net/), advised by [Prof. Si Liu](https://scholar.google.com/citations?user=-QtVtNEAAAAJ&hl=en), with an expected graduation date of ``2027.01``. I received my B.Eng. from Beihang University in 2021. Currently, I am also a research intern at Tencent HunYuan. My research interests lie in ``Large Language Models`` and ``Deep Reinforcement Learning``.
+I obtained my Ph.D. from the Institute of Artificial Intelligence, Beihang University, in ``2026.12``, advised by [Prof. Si Liu](https://scholar.google.com/citations?user=-QtVtNEAAAAJ&hl=en). I received my B.Eng. from Beihang University in 2021. Currently, I am also a research intern at Tencent HunYuan. My research interests lie in ``Large Language Models`` and ``Deep Reinforcement Learning``.
 
 <div class="job-seeking-callout">
   <span class="job-seeking-label">Availability</span>
